@@ -29,6 +29,8 @@ cat > "$appdir/AppRun" <<'APPRUN'
 exec "$APPDIR/justaboard" "$@"
 APPRUN
 chmod +x "$appdir/AppRun"
+# mktemp makes the directory private; the AppImage has to be readable by everyone who runs it.
+chmod -R a+rX "$appdir"
 
 mkdir -p dist
 ARCH=$arch appimagetool --no-appstream "$appdir" "dist/Justaboard-$arch.AppImage"
