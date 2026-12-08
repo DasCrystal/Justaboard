@@ -184,6 +184,14 @@ static void my_application_init(MyApplication* self) {
   self->shell = nullptr;
 }
 
+// G_APPLICATION_FLAGS_NONE was renamed in GLib 2.74 and is deprecated since; older systems
+// (Ubuntu 22.04, which builds the AppImage) only have the old name.
+#if GLIB_CHECK_VERSION(2, 74, 0)
+#define JUSTABOARD_APP_FLAGS G_APPLICATION_DEFAULT_FLAGS
+#else
+#define JUSTABOARD_APP_FLAGS G_APPLICATION_FLAGS_NONE
+#endif
+
 MyApplication* my_application_new() {
   // Set the program name to the application ID, which helps various systems
   // like GTK and desktop environments map this running application to its
@@ -193,5 +201,5 @@ MyApplication* my_application_new() {
 
   return MY_APPLICATION(g_object_new(my_application_get_type(),
                                      "application-id", APPLICATION_ID, "flags",
-                                     G_APPLICATION_DEFAULT_FLAGS, nullptr));
+                                     JUSTABOARD_APP_FLAGS, nullptr));
 }
