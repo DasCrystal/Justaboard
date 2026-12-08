@@ -1,0 +1,155 @@
+# Builds the tablet app and the desktop app for every platform. Every run uploads the files as
+# artifacts; pushing a tag like v1.0.0 also publishes them as a GitHub release.
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: 3.47.5
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: host/go.mod
+          cache-dependency-path: host/go.mod
+      - name: Tablet app
+        run: |
+          flutter pub get
+          flutter analyze lib test
+          flutter test
+      - name: Desktop app
+        working-directory: desktop
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+      - name: Engine
+        working-directory: host
+        run: |
+          go vet ./...
+          go test ./...
+          GOOS=windows go vet ./...
+
+  android:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      # Signed with the debug key (android/app/build.gradle.kts) until a release key is set up.
+      - run: flutter build apk --release --no-tree-shake-icons
+      - run: mv build/app/outputs/flutter-apk/app-release.apk Justaboard.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: Justaboard.apk
+
+  linux:
+    needs: test
+    runs-on: ubuntu-22.04 # the oldest glibc still supported, so the AppImage runs on more systems
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: host/go.mod
+          cache-dependency-path: host/go.mod
+      # Runners have no FUSE, so appimagetool runs extracted.
+      - name: appimagetool
+        run: |
+          mkdir -p "$HOME/bin"
+          curl -fsSL -o "$HOME/bin/appimagetool.AppImage" \
+            https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x "$HOME/bin/appimagetool.AppImage"
+          printf '#!/bin/sh\nexec "$HOME/bin/appimagetool.AppImage" --appimage-extract-and-run "$@"\n' > "$HOME/bin/appimagetool"
+          chmod +x "$HOME/bin/appimagetool"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - run: ./scripts/build-linux.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: dist/*.AppImage
+
+  macos:
+    needs: test
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: host/go.mod
+          cache-dependency-path: host/go.mod
+      # Signed ad hoc. For a Developer ID signature, import the certificate into the keychain
+      # here and set SIGN_IDENTITY.
+      - run: ./scripts/build-macos.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: dist/Justaboard.dmg
+
+  windows:
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: host/go.mod
+          cache-dependency-path: host/go.mod
+      - run: .\scripts\build-windows.ps1
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: dist/Justaboard.exe
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, linux, macos, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true

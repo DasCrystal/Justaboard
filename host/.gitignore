@@ -1,0 +1,5 @@
+justaboard-usb
+justaboard-host
+*.exe
+app.zip
+/host

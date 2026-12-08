@@ -1,0 +1,8 @@
+# Lets the logged-in user run justaboard-host without root. The desktop app's setup wizard
+# installs the same rule; install it by hand only when using the daemon alone:
+# sudo cp 70-justaboard.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+
+# Virtual HID devices.
+KERNEL=="uhid", SUBSYSTEM=="misc", TAG+="uaccess"
+# Android devices in accessory mode.
+SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", ATTR{idProduct}=="2d0[0-5]", TAG+="uaccess"

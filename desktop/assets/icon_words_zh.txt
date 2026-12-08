@@ -1,0 +1,1509 @@
+# Material icon name words → Traditional Chinese search terms (space separated).
+# Icon names are snake_case English; each word is looked up here. Brand names are left out.
+off 關閉 關 停用
+add 新增 加入 加
+alt 替代 另一個
+circle 圓形 圓圈 圓
+local 本地 附近 當地
+wifi 無線網路 網路
+arrow 箭頭
+outline 外框 輪廓 空心
+bar 列 長條 酒吧
+on 開啟 開
+format 格式
+view 檢視 視圖 顯示
+settings 設定
+filter 篩選 濾鏡
+no 無 禁止 沒有
+right 右 向右
+left 左 向左
+sports 運動 體育
+signal 訊號 信號
+keyboard 鍵盤
+directions 路線 方向 導航
+camera 相機 攝影機
+to 到
+video 影片 視訊 影像
+select 選取 選擇
+plus 加 加號
+phone 電話 手機
+file 檔案 文件
+down 下 向下
+disabled 停用 已停用
+chart 圖表
+auto 自動
+vertical 垂直 直向
+remove 移除 刪除 減
+person 人 人物 使用者
+mode 模式
+border 邊框 框線
+up 上 向上
+photo 照片 相片
+not 不 非
+lock 鎖 鎖定
+location 位置 地點 定位
+edit 編輯 修改 鉛筆
+battery 電池 電量
+text 文字 文本
+in 進入 內
+play 播放 遊玩
+check 勾選 打勾 確認
+call 通話 打電話
+align 對齊
+screen 螢幕 畫面
+mobiledata 行動數據
+home 首頁 主頁 家 房子
+folder 資料夾
+filled 填滿 實心
+crop 裁切 裁剪
+brightness 亮度
+update 更新
+panorama 全景
+list 清單 列表
+hdr 高動態範圍
+do 做
+dining 用餐 餐廳
+cellular 行動網路 蜂巢式
+card 卡片 卡
+swipe 滑動 滑
+pin 圖釘 釘選 定位點
+perm 權限
+library 媒體庫 圖書館 資料庫
+horizontal 水平 橫向
+download 下載
+center 中央 中心 置中
+bluetooth 藍牙
+all 全部 所有
+work 工作 公事包
+share 分享 共用
+seat 座位 座椅
+open 開啟 打開
+new 新 新增
+insert 插入
+forward 前進 轉寄 快轉
+face 臉 臉孔 表情
+emoji 表情符號
+drive 雲端硬碟 硬碟 駕駛
+disturb 打擾
+currency 貨幣 錢
+airline 航空
+wb 白平衡
+turn 轉彎 轉
+star 星星 星號 收藏
+search 搜尋 放大鏡 尋找
+rotation 旋轉
+one 一 1
+notifications 通知 鈴鐺
+network 網路
+more 更多 其他
+exposure 曝光
+data 資料 數據
+control 控制
+contact 聯絡人 聯絡
+cloud 雲端 雲
+chat 聊天 對話
+back 返回 上一步 後
+alert 警示 警告 提醒
+access 存取 權限
+two 二 2
+timer 計時器 定時
+table 表格 桌子
+system 系統
+switch 切換 開關
+security 安全 防護
+rotate 旋轉
+power 電源 開關機
+photos 相片 照片
+page 頁面 頁
+note 筆記 便條 音符
+motion 動作 動態
+mic 麥克風 收音
+mark 標記
+looks 外觀 樣式
+label 標籤
+key 鑰匙 按鍵 金鑰
+input 輸入
+history 歷史 記錄
+full 完整 全
+front 前 正面
+electric 電動 電力
+double 雙 兩倍
+done 完成 打勾
+content 內容
+connected 已連線 已連接
+closed 已關閉 關閉
+car 汽車 車
+calendar 日曆 行事曆
+bookmark 書籤
+assignment 作業 任務 指派
+app 應用程式 程式
+account 帳戶 帳號
+volume 音量 聲音
+upload 上傳
+tv 電視
+time 時間
+thumb 拇指 讚
+three 三 3
+sync 同步
+swap 交換 對調
+speaker 喇叭 揚聲器
+shopping 購物
+sentiment 情緒 心情 表情
+send 傳送 送出
+queue 佇列 排隊
+playlist 播放清單
+phonelink 手機連結
+pause 暫停
+music 音樂
+move 移動 搬移
+mail 郵件 信件 信箱
+line 線 線條
+image 圖片 影像
+group 群組 團體
+grid 格線 網格 方格
+free 免費 自由
+four 四 4
+event 活動 事件
+door 門
+device 裝置 設備
+delete 刪除 垃圾桶
+box 方塊 盒子 箱
+alarm 鬧鐘 鬧鈴
+warning 警告 注意
+wallet 錢包
+voice 語音 聲音
+twenty 二十 20
+stay 停留 待在
+station 車站 站
+smart 智慧
+sim 晶片卡
+services 服務
+room 房間 室
+report 回報 報告 檢舉
+replay 重播
+repeat 重複
+radio 收音機 廣播 單選
+portrait 人像 直向
+picture 圖片 照片
+people 人們 多人
+paste 貼上
+next 下一個 下一步
+mobile 行動 手機
+landscape 風景 橫向
+ios 蘋果
+hourglass 沙漏 等待
+high 高
+flip 翻轉 鏡像
+fire 火 火焰
+fiber 光纖
+error 錯誤
+email 電子郵件 郵件
+drop 掉落 滴 拖放
+desktop 桌面 電腦
+copy 複製
+comment 留言 評論 註解
+color 顏色 色彩
+code 程式碼 代碼
+clear 清除
+cell 儲存格 手機 細胞
+button 按鈕
+blur 模糊
+audio 音訊 聲音
+and 和
+zoom 縮放
+woman 女人 女性
+web 網頁 網站
+unread 未讀
+unfold 展開
+trending 趨勢 熱門
+travel 旅行 旅遊
+top 頂部 上方
+toggle 切換 開關
+tethering 網路共用 熱點
+store 商店 儲存
+stop 停止
+square 正方形 方形
+south 南
+size 大小 尺寸
+six 六 6
+shortcut 捷徑 快捷鍵
+shop 商店 購物
+shades 陰影 遮陽
+sd 記憶卡
+scanner 掃描器
+roller 滾輪 滑輪
+restore 還原 復原
+restaurant 餐廳
+point 點
+offline 離線
+normal 一般 正常
+none 無
+my 我的
+movie 電影
+monitor 螢幕 監視器 監控
+money 金錢 錢
+missed 未接
+menu 選單 菜單
+man 男人 男性
+link 連結
+lens 鏡頭
+laptop 筆電 筆記型電腦
+join 加入
+internet 網際網路 網路
+inbox 收件匣
+important 重要
+highlight 醒目提示 螢光筆 強調
+help 說明 幫助 問號
+good 好
+fps 影格率
+for 給
+flight 航班 飛行
+flash 閃光燈 閃電
+five 五 5
+expand 展開 擴大
+emergency 緊急
+domain 網域 領域
+devices 裝置
+contacts 聯絡人 通訊錄
+class 類別 課程
+cart 購物車
+bottom 底部 下方
+bike 腳踏車 自行車
+bad 壞
+assistant 助理 助手
+asset 資產
+android 安卓
+airplanemode 飛航模式
+workspaces 工作區
+with 帶有
+width 寬度
+wide 寬
+west 西
+week 週 星期
+water 水
+watch 手錶 觀看
+vpn 虛擬私人網路
+vert 垂直
+turned 轉向
+translate 翻譯
+transit 大眾運輸 交通
+thermostat 恆溫器 溫度
+task 工作 任務
+tablet 平板
+tab 分頁
+support 支援 客服
+sunny 晴天 太陽
+subway 地鐵 捷運
+style 樣式 風格
+stories 故事 限時動態
+statusbar 狀態列
+split 分割
+spatial 空間
+snowing 下雪
+sms 簡訊
+small 小
+seven 七 7
+service 服務
+sensor 感應器 感測器
+score 分數
+schedule 排程 時程 時鐘
+saver 節省
+save 儲存 存檔
+satisfied 滿意
+safety 安全
+rule 規則 尺
+rtl 由右至左
+road 道路 路
+reset 重設 重置
+repair 修理 維修
+record 錄製 錄音 記錄
+read 已讀 閱讀
+railway 鐵路
+qr 二維碼 條碼
+print 列印 印表機
+present 呈現 簡報
+personal 個人
+paused 已暫停
+out 出 外
+notes 筆記
+north 北
+nine 九 9
+nature 自然 大自然
+merge 合併
+media 媒體
+me 我
+map 地圖
+manage 管理
+mac 蘋果電腦
+low 低
+lightbulb 燈泡 點子
+less 較少 收合
+legroom 腿部空間
+large 大
+invert 反轉 反相
+info 資訊 說明
+hotel 飯店 旅館
+hide 隱藏
+headset 耳機
+hand 手
+groups 群組
+gps 定位
+gpp 防護
+fullscreen 全螢幕
+food 食物 美食
+focus 對焦 專注
+flat 平
+flag 旗幟 標記
+fix 修正 修復
+find 尋找 搜尋
+feed 動態 訊息串
+favorite 最愛 愛心 收藏
+extension 擴充功能 外掛 拼圖
+explore 探索 指南針
+encryption 加密
+eight 八 8
+east 東
+diversity 多元
+display 顯示 螢幕
+developer 開發人員 開發者
+density 密度
+dashboard 儀表板 主控台
+credit 信用
+crash 當機 崩潰
+colors 顏色
+child 兒童 小孩
+change 變更 改變
+cast 投放 投影
+caption 字幕 說明文字
+cancel 取消
+business 商業 公司
+bus 公車 巴士
+bubble 氣泡 泡泡
+browser 瀏覽器
+book 書 書本 預訂
+bolt 閃電
+board 板 面板
+bedroom 臥室
+bed 床
+balance 平衡 餘額
+backup 備份
+awesome 驚人
+attach 附加 附件 迴紋針
+as 作為
+accessible 無障礙
+accessibility 無障礙 協助工具
+windows 視窗 窗戶
+window 視窗 窗戶
+widgets 小工具
+weight 重量 體重
+weak 弱
+wash 洗
+wallpaper 桌布 壁紙
+vote 投票
+visibility 可見 眼睛 顯示
+videogame 電玩 遊戲
+videocam 攝影機
+very 非常
+verified 已驗證 認證
+user 使用者 用戶
+usb 隨身碟
+unknown 未知
+type 類型 輸入
+transfer 傳輸 轉帳
+training 訓練
+train 火車 列車
+track 軌道 追蹤 音軌
+touch 觸控 觸碰
+tool 工具
+today 今天
+timeline 時間軸
+thirty 三十 30
+textdirection 文字方向
+ten 十 10
+temple 寺廟
+taxi 計程車
+tag 標籤
+supported 支援
+subtitles 字幕
+subdirectory 子目錄
+strong 強
+stroller 嬰兒車
+strikethrough 刪除線
+stream 串流 直播
+storage 儲存空間
+stacked 堆疊
+speed 速度
+space 空間 空白
+source 來源 原始碼
+sort 排序
+snippet 片段
+slight 輕微
+skip 略過 跳過
+skating 溜冰
+sixty 六十 60
+shuffle 隨機播放 洗牌
+shield 盾牌 防護
+sharp 尖角
+setup 設定 安裝
+sensors 感應器
+searching 搜尋中
+screenshot 螢幕截圖 截圖
+scooter 滑板車 機車
+scale 縮放 比例 秤
+savings 儲蓄 存錢
+satellite 衛星
+run 執行 跑步
+route 路線
+rounded 圓角
+roundabout 圓環
+rooms 房間
+rocket 火箭
+ring 鈴聲 戒指 環
+return 返回 退回
+retouching 修圖
+request 要求 請求
+reply 回覆
+recline 斜躺
+receipt 收據 發票
+reader 閱讀器
+raw 原始
+ratio 比例
+rate 評分 費率
+ramp 坡道
+quote 引用 引號
+quick 快速
+question 問題 問號
+query 查詢
+public 公開 地球
+psychology 心理
+propane 丙烷 瓦斯
+problem 問題
+priority 優先
+primary 主要
+price 價格
+presentation 簡報
+prediction 預測
+post 貼文 郵政
+pie 圓餅
+piano 鋼琴
+photosphere 環景照片
+pest 害蟲
+pending 待處理 等待中
+password 密碼
+pan 平移 移動
+over 覆蓋
+outlined 外框
+outgoing 外撥 傳出
+outdoor 戶外
+other 其他
+online 線上
+of 的
+numbered 編號
+null 空
+now 現在
+notification 通知
+noise 噪音
+nightlight 夜燈
+night 夜晚 晚上
+neutral 中立 中性
+neg 負
+nearby 附近
+near 附近
+navigation 導航
+navigate 導航
+moped 輕型機車
+mood 心情
+month 月
+moderator 版主
+minus 減 減號
+meter 計量表
+messenger 即時通訊
+membership 會員
+meeting 會議
+medium 中
+medication 藥物
+medical 醫療
+meals 餐點
+markunread 標為未讀
+maps 地圖
+mall 商場 購物中心
+luggage 行李
+lte 行動網路
+locked 已鎖定
+live 直播 即時
+linked 已連結
+linear 線性
+light 燈 光 淺色
+leave 離開 葉子
+leak 洩漏
+layers 圖層
+launch 啟動 開啟
+language 語言 地球
+kitchen 廚房
+inventory 庫存
+install 安裝
+inner 內部
+information 資訊
+indent 縮排
+increase 增加
+import 匯入
+hydrant 消防栓
+hub 集線器 中心
+how 如何
+house 房子 住宅
+horiz 水平
+hls 串流
+heart 愛心 心
+hearing 聽力
+headphones 耳機
+golf 高爾夫
+gmailerrorred 郵件錯誤
+giftcard 禮物卡
+gif 動圖
+gas 加油站 瓦斯
+from 從
+friendly 友善
+fork 叉子 分支
+font 字型
+fmd 尋找裝置
+flashlight 手電筒
+fixed 固定
+fill 填滿 填色
+featured 精選
+fast 快速
+eye 眼睛
+extra 額外
+external 外部
+exit 離開 出口
+euro 歐元
+escalator 手扶梯
+enhanced 加強
+enhance 增強
+end 結束 末端
+elderly 長者 老人
+eighteen 十八 18
+egg 蛋
+edgesensor 邊緣感應
+earbuds 耳塞式耳機
+dynamic 動態
+dvr 錄影機
+dry 乾燥
+drag 拖曳
+donut 甜甜圈
+document 文件
+distribute 分配 分散
+dissatisfied 不滿意
+dialer 撥號
+degrees 度
+decrease 減少
+day 日 白天
+dataset 資料集
+cut 剪下
+curtains 窗簾
+current 目前
+create 建立
+confirmation 確認
+compare 比較
+compact 精簡
+comfy 舒適
+collections 收藏
+coffee 咖啡
+cloudy 多雲
+close 關閉 叉
+clock 時鐘
+cleaning 清潔
+chevron 角括號 箭頭
+checklist 檢查清單
+charging 充電
+changes 變更
+chair 椅子
+calling 通話中
+by 依
+bulleted 項目符號
+build 建構 工具 扳手
+broken 損壞
+broadcast 廣播
+breakfast 早餐
+books 書籍
+boat 船
+block 封鎖 阻擋
+blinds 百葉窗
+bedtime 就寢
+bank 銀行
+backspace 退格
+backpack 背包
+baby 嬰兒
+atm 提款機
+aspect 長寬
+array 陣列
+archive 封存
+apps 應用程式
+angle 角度
+alternate 替代
+album 相簿 專輯
+airport 機場
+agent 代理
+active 啟用
+accounts 帳戶
+zip 壓縮
+zero 零 0
+yuan 人民幣 元
+yen 日圓
+yard 庭院
+wrong 錯誤
+wrap 換行 包覆
+workspace 工作區
+workload 工作量
+without 沒有
+within 之內
+wired 有線
+wine 葡萄酒
+wind 風
+where 哪裡
+wheeler 輪
+wheelchair 輪椅
+whatshot 熱門 火
+weekend 週末
+webhook 網路鉤子
+wc 廁所
+waving 揮手
+waves 波浪
+watermark 浮水印
+waterfall 瀑布
+warehouse 倉庫
+walking 步行
+walker 助行器
+walk 走路
+vrpano 虛擬實境全景
+volunteer 志工
+volleyball 排球
+volcano 火山
+voicemail 語音信箱
+visible 可見
+vintage 復古
+village 村莊
+villa 別墅
+vignette 暗角
+vibration 震動
+verification 驗證
+vaping 電子菸
+vape 電子菸
+vaccines 疫苗
+usage 使用量
+upward 向上
+upgrade 升級
+updates 更新
+updated 已更新
+upcoming 即將到來
+unsubscribe 取消訂閱
+unselected 未選取
+unpublished 未發佈
+unlock 解鎖
+units 單位
+unit 單位
+undo 復原
+underlined 底線
+underline 底線
+unchecked 未勾選
+unarchive 取消封存
+umbrella 雨傘
+twilight 黃昏
+twighlight 黃昏
+twelve 十二 12
+tungsten 鎢絲
+tune 調整
+tub 浴缸
+tty 聽障電話
+tsunami 海嘯
+try 嘗試
+truck 卡車
+troubleshoot 疑難排解
+trolley 推車
+trip 旅程
+tree 樹
+trash 垃圾桶 刪除
+transportation 交通
+transgender 跨性別
+transform 變形
+transcribe 轉錄
+tram 電車
+traffic 交通 紅綠燈
+tracking 追蹤
+toys 玩具
+toy 玩具
+tower 塔
+tour 導覽
+total 總計
+tornado 龍捲風
+topic 主題
+tonality 色調
+toll 收費
+tokens 代幣
+token 代幣
+toc 目錄
+title 標題
+tire 輪胎
+tips 提示
+tip 提示 小費
+timelapse 縮時
+tilt 傾斜
+ticket 票
+thunderstorm 雷雨
+thumbs 拇指 讚
+thresholding 閾值
+threesixty 三百六十度 環景
+threed 立體 3D
+thirteen 十三 13
+theaters 劇院
+theater 劇院
+the 這
+texture 紋理 材質
+textsms 簡訊
+terrain 地形
+terminal 終端機
+tennis 網球
+tech 科技
+tapas 小吃
+tap 點按
+tank 水箱 坦克
+talk 說話
+takeout 外帶
+takeoff 起飛
+synagogue 猶太教堂
+symbols 符號
+symbol 符號
+sweep 掃除
+surround 環繞
+surfing 衝浪
+supervisor 主管
+supervised 受監督
+superscript 上標
+summarize 摘要
+suite 套件
+suggest 建議
+subscriptions 訂閱
+subscript 下標
+subject 主旨
+streetview 街景
+straighten 拉直
+straight 直行
+storm 暴風雨
+storefront 店面
+stops 停靠站
+sticky 便利貼
+step 步驟 階梯
+std 標準
+stats 統計
+started 已開始
+start 開始
+stars 星星
+standby 待機
+stand 站立
+stairs 樓梯
+stadium 體育場
+stable 穩定
+ssid 網路名稱
+spoke 輻條
+splitscreen 分割畫面
+spellcheck 拼字檢查
+specimen 樣本
+special 特殊
+spacing 間距
+spa 水療
+soup 湯
+sound 聲音
+sos 求救
+solar 太陽能
+social 社群
+soccer 足球
+soap 肥皂
+snowshoeing 雪鞋健行
+snowmobile 雪地摩托車
+snowboarding 滑雪板
+snooze 貪睡
+smoking 吸菸
+smoke 煙
+smartphone 智慧型手機
+slow 慢
+sliding 滑動
+slideshow 投影片
+sledding 雪橇
+skiing 滑雪
+skateboarding 滑板
+sixteen 十六 16
+single 單一
+silence 靜音
+signs 標誌
+signpost 路標
+sign 標誌 簽名
+siding 外牆
+sidebar 側邊欄
+sick 生病
+shuttle 接駁車
+shutter 快門
+shower 淋浴
+show 顯示
+short 短
+shipping 運送 出貨
+shift 轉移 換檔
+shelves 架子
+shelter 庇護所
+shared 共用
+shapes 形狀
+shape 形狀
+shade 陰影
+severe 嚴重
+seventeen 十七 17
+setting 設定
+set 設定
+sell 販售
+self 自我
+segment 區段
+see 看
+searched 已搜尋
+scuba 潛水
+scoreboard 記分板
+science 科學
+school 學校
+schema 結構
+scatter 散佈
+scan 掃描
+saved 已儲存
+sanitizer 消毒
+sale 特賣
+sailing 航行 帆船
+rv 露營車
+rupee 盧比
+running 跑步
+rugby 橄欖球
+ruble 盧布
+rtt 即時文字
+rsvp 回覆
+rss 訂閱
+rows 列
+rowing 划船
+router 路由器
+round 圓
+roofing 屋頂
+roll 捲動
+rodent 囓齒動物
+rickshaw 人力車
+rice 米飯
+rewind 倒轉
+reviews 評論
+review 評論 審查
+returned 已退回
+restroom 洗手間
+restart 重新啟動
+replace 取代
+repartition 重新分割
+reorder 重新排序
+rental 租賃
+rename 重新命名
+remote 遠端 遙控
+remember 記住
+releases 版本
+registration 註冊
+reg 註冊
+refresh 重新整理
+reduced 減少
+reduce 減少
+redo 重做
+redeem 兌換
+red 紅色
+recycling 回收
+rectangle 矩形 長方形
+recording 錄製中
+recommend 推薦
+recent 最近
+received 已接收
+rebase 變基
+rear 後方
+real 真實
+reaction 反應
+rating 評分
+range 範圍
+ramen 拉麵
+radar 雷達
+quiz 測驗
+quilt 被子
+quickreply 快速回覆
+quantity 數量
+quality 品質
+push 推播 推
+punch 打卡
+pump 幫浦
+published 已發佈
+publish 發佈
+protected 受保護
+production 生產
+private 私人
+privacy 隱私
+printshop 印刷店
+previous 上一個
+preview 預覽
+premium 進階
+pregnant 懷孕
+preferences 偏好設定
+precision 精確
+pound 英鎊 井字號
+portable 可攜式
+pool 泳池
+polymer 聚合物
+polyline 折線
+poll 投票
+policy 政策
+police 警察
+podcasts 播客
+plumbing 水管
+plot 繪圖
+plan 計畫
+plagiarism 抄襲
+place 地點
+pizza 披薩
+pivot 樞紐
+ping 偵測
+pinch 捏合 縮放
+pickup 取貨
+photography 攝影
+phishing 網路釣魚
+pharmacy 藥局
+pets 寵物
+percent 百分比
+pentagon 五邊形
+pedal 踏板
+pdf 文件
+payments 付款
+payment 付款
+pattern 圖案 圖樣
+party 派對
+parking 停車
+park 公園 停車
+parent 家長
+paragliding 滑翔傘
+panel 面板
+pallet 棧板
+palette 調色盤
+paint 油漆 繪畫
+paid 已付款
+pageview 頁面瀏覽
+pages 頁面
+padding 內距
+overscan 過掃描
+overline 上劃線
+outward 向外
+output 輸出
+outlet 插座
+outer 外部
+outbox 寄件匣
+outbound 外撥
+outbond 外撥
+outage 中斷
+ouline 外框
+original 原始
+origin 原點
+option 選項
+opacity 不透明度
+onetwothree 數字 123
+ondemand 隨選
+oil 油
+office 辦公室
+offer 優惠
+occupied 已佔用
+objects 物件
+object 物件
+numbers 數字
+number 數字 號碼
+num 數字
+nordic 北歐
+nodata 無資料
+nineteen 十九 19
+nights 夜晚
+nightlife 夜生活
+nfc 感應
+newspaper 報紙
+nest 巢
+natural 自然
+nat 網路位址轉譯
+mute 靜音
+museum 博物館
+multitrack 多軌
+multiple 多個
+multiline 多行
+msg 訊息
+moving 移動中
+movies 電影
+mouse 滑鼠
+motorsports 賽車
+motorcycle 機車 摩托車
+mosque 清真寺
+mosaic 馬賽克
+moon 月亮
+monochrome 單色 黑白
+monetization 營利 賺錢
+module 模組
+model 模型
+mms 多媒體簡訊
+mma 綜合格鬥
+miscellaneous 其他
+minor 次要
+minimize 最小化
+mini 迷你
+military 軍事
+microwave 微波爐
+message 訊息
+memory 記憶體
+mediation 調解
+meal 餐點
+maybe 也許
+maximize 最大化
+max 最大
+masks 口罩 面具
+martial 武術
+margin 邊距
+manufacturing 製造
+manual 手動
+male 男性
+maker 製作者
+mailbox 信箱
+made 製作
+macro 微距 巨集
+lyrics 歌詞
+lunch 午餐
+loyalty 忠誠
+loupe 放大鏡
+loop 循環
+long 長
+logout 登出
+logo 標誌
+login 登入
+loader 載入
+living 客廳 生活
+listed 已列出
+lira 里拉
+liquor 酒
+liquid 液體
+limits 限制
+lesson 課程
+legend 圖例
+leaf 葉子
+leaderboard 排行榜
+laundry 洗衣
+later 稍後
+late 遲到
+last 最後
+landslide 山崩
+land 陸地
+lan 區域網路
+kitesurfing 風箏衝浪
+king 國王
+kebab 烤肉串 直排點
+kayaking 獨木舟
+kanban 看板
+kabaddi 卡巴迪
+justify 左右對齊
+italic 斜體
+iso 感光度
+iron 熨斗
+iridescent 彩虹色
+iphone 手機
+invoke 呼叫
+invitation 邀請
+interpreter 口譯
+interests 興趣
+interested 感興趣
+integration 整合
+instructions 說明
+insights 洞察
+injury 受傷
+indoor 室內
+individual 個人
+indicator 指示器
+indeterminate 不確定
+ind 印度
+incomplete 未完成
+inclusive 包容
+incandescent 白熾燈
+inactive 未啟用
+improvement 改善
+imagesearch 以圖搜尋
+identity 身分
+icecream 冰淇淋
+ice 冰
+ic 積體電路
+hvac 空調
+https 安全連線
+http 網址
+html 網頁
+houses 房屋
+houseboat 船屋
+hot 熱
+hospital 醫院
+hookup 連接
+holiday 假期
+hockey 曲棍球
+hive 蜂巢
+hindu 印度教
+hiking 健行
+hexagon 六邊形
+hevc 影片編碼
+height 高度
+heat 熱 暖氣
+health 健康
+healing 療癒
+headline 標題
+hdmi 影音線
+hd 高畫質
+hardware 硬體
+handyman 修繕
+handshake 握手 合作
+hands 手
+handle 把手
+handball 手球
+half 一半
+hail 冰雹
+gymnastics 體操
+grocery 雜貨
+grill 烤肉
+grass 草
+graphic 圖形
+graph 圖表
+grain 顆粒
+grading 評分
+gradient 漸層
+grade 等級 成績
+goldenratio 黃金比例
+go 前往
+gite 度假屋
+girl 女孩
+get 取得
+gesture 手勢
+generating 產生中
+gavel 法槌 法律
+garage 車庫
+games 遊戲
+gamepad 手把 遊戲控制器
+gallery 圖庫 相簿
+functions 函式
+ft 英尺
+franc 法郎
+frames 影格 框架
+fourteen 十四 14
+foundation 基礎
+forwardslash 斜線
+forwarded 已轉寄
+forum 論壇
+fort 堡壘
+form 表單
+forklift 堆高機
+forever 永遠
+forest 森林
+football 美式足球
+foot 腳
+follow 追蹤
+fold 摺疊
+foggy 起霧
+fluorescent 日光燈
+flourescent 日光燈
+florist 花店
+flood 洪水
+flipped 已翻轉
+flatware 餐具
+flare 光暈
+flaky 不穩定
+flags 旗幟
+fitness 健身
+fit 符合 合適
+fisheye 魚眼
+fish 魚
+first 第一
+fireplace 壁爐
+fingerprint 指紋
+fifteen 十五 15
+fields 欄位
+festival 節慶
+ferry 渡輪
+fence 圍欄
+female 女性
+feedback 意見回饋
+fax 傳真
+fastfood 速食
+fare 票價
+fan 風扇
+family 家庭
+failed 失敗
+factory 工廠
+fact 事實
+faces 臉孔
+extinguisher 滅火器
+export 匯出
+exploration 探索
+explicit 限制級
+exchange 交換 兌換
+events 活動
+ev 電動車
+ethernet 乙太網路 網路線
+eta 預計抵達
+estate 房地產
+esports 電競
+errors 錯誤
+erase 擦除 橡皮擦
+equalizer 等化器
+eq 等化器
+enterexit 進出
+engineering 工程
+energy 能源
+enabled 已啟用
+empty 空的
+emotions 情緒
+emoticon 表情符號
+eleven 十一 11
+elevator 電梯
+electrical 電器
+eject 退出
+education 教育
+edu 教育
+eco 環保
+duplicate 複製 重複
+duo 雙人
+drinks 飲料
+drink 飲料
+draw 繪圖 畫
+drama 戲劇
+drafts 草稿
+downward 向下
+downloading 下載中
+downhill 下坡
+doorbell 門鈴
+dock 擴充座 停靠
+dns 網域名稱
+dnd 勿擾
+diving 潛水
+divider 分隔線
+distance 距離
+discount 折扣
+disc 光碟
+dirty 髒
+directory 目錄
+direction 方向
+dinner 晚餐
+din 噪音
+difference 差異
+diamond 鑽石
+dialpad 撥號鍵盤
+dew 露水
+dev 開發
+details 詳細資料
+desk 書桌
+design 設計
+deselect 取消選取
+description 描述
+departure 出發
+department 部門
+delivery 外送 配送
+dehaze 去霧 選單
+default 預設
+deck 甲板
+deblur 去模糊
+daydream 白日夢
+date 日期
+dash 破折號
+dark 深色 暗
+dangerous 危險
+damage 損壞
+cyclone 氣旋
+cw 順時針
+customize 自訂
+cruelty 殘忍
+crisis 危機
+cricket 板球
+crib 嬰兒床
+creation 創作
+cozy 舒適
+course 課程
+countertops 流理台
+cottage 小屋
+corporate 企業
+coronavirus 冠狀病毒
+corner 角落
+copyright 版權
+cookie 餅乾
+conveyor 輸送帶
+convenience 便利
+contrast 對比
+contactless 感應式
+construction 施工 建設
+connectivity 連線
+connecting 連線中
+connect 連接
+computer 電腦
+compress 壓縮
+compost 堆肥
+composite 合成
+component 元件
+compass 指南針
+commute 通勤
+commit 提交
+commerce 商務
+comments 留言
+command 指令
+comfortable 舒適
+comedy 喜劇
+column 欄
+colorize 上色
+collection 收藏
+cold 冷
+co2 二氧化碳
+co 一氧化碳
+click 點擊
+clean 清潔
+city 城市
+circular 圓形
+church 教堂
+chromebook 筆電
+chrome 瀏覽器
+checkroom 衣帽間
+checkout 結帳
+checked 已勾選
+channel 頻道
+changing 變更中
+chalet 小木屋
+celebration 慶祝
+ccw 逆時針
+category 類別 分類
+catching 捕捉
+castle 城堡
+casino 賭場
+cases 案例
+carpenter 木工
+carousel 輪播
+care 照顧
+capslock 大寫鎖定
+capacity 容量
+candlestick 蠟燭圖 K線
+cancellation 取消
+campaign 活動
+cameraswitch 切換鏡頭
+cam 攝影機
+calls 通話
+callback 回撥
+calibration 校正
+calculate 計算 計算機
+cal 日曆
+cake 蛋糕
+cafe 咖啡廳
+cached 快取
+cable 線材
+cabin 小屋
+busy 忙碌
+burst 連拍
+bungalow 平房
+builder 建構
+bug 蟲 錯誤
+buddhist 佛教
+brush 筆刷 刷子
+brunch 早午餐
+browse 瀏覽
+break 休息 中斷
+branding 品牌
+boy 男孩
+bowl 碗
+bookmarks 書籤
+bold 粗體
+bloodtype 血型
+blocking 封鎖
+blind 盲人
+blender 果汁機
+blank 空白
+bitcoin 比特幣
+biotech 生物科技
+beverage 飲料
+bento 便當
+belt 腰帶
+before 之前
+beenhere 已到過
+beach 海灘
+bathtub 浴缸
+bathroom 浴室
+batch 批次
+basketball 籃球
+basket 籃子
+baseball 棒球
+barrel 槍管 桶
+barcode 條碼
+ballot 選票
+balcony 陽台
+bakery 麵包店
+bags 袋子
+bag 袋子 包包
+badge 徽章 識別證
+axis 軸
+aware 感知
+available 可用
+av 影音
+autorenew 自動更新
+autofps 自動影格率
+audiotrack 音軌 音符
+attribution 出處
+attributes 屬性
+attractions 景點
+attraction 景點
+attachment 附件
+at 在
+assured 保證
+assist 輔助
+assessment 評估
+arts 藝術
+article 文章
+art 藝術
+arrows 箭頭
+arrival 抵達
+area 區域
+architecture 建築
+ar 擴增實境
+approval 核准
+applications 應用程式
+api 介面
+apartment 公寓
+apart 分開
+aod 螢幕常亮
+antenna 天線
+answer 答案 回答
+announcement 公告
+animation 動畫
+angleup 角向上
+angledown 角向下
+angled 有角度
+anchor 錨
+analytics 分析
+amp 擴大機
+america 美洲
+amber 琥珀
+alpha 字母
+alarms 鬧鐘
+airports 機場
+airplay 投放
+airplane 飛機
+airlines 航空公司
+air 空氣
+agriculture 農業
+agenda 議程
+adult 成人
+ads 廣告
+admin 管理員
+adjust 調整
+added 已新增
+addchart 新增圖表
+ad 廣告
+actual 實際
+actors 演員
+activity 活動
+activism 社運
+actions 動作
+action 動作
+ac 冷氣
+abc 字母
+mp 百萬像素
+sip 網路電話
+wysiwyg 所見即所得 編輯器
+svideo 影像端子

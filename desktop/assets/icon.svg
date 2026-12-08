@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#161616"/>
+  <!-- tablet -->
+  <rect x="52" y="64" width="152" height="128" rx="14" fill="none" stroke="#f2f2f2" stroke-width="12"/>
+  <!-- key column on the right edge -->
+  <rect x="162" y="84" width="22" height="22" rx="4" fill="#8a8a8a"/>
+  <rect x="162" y="114" width="22" height="22" rx="4" fill="#8a8a8a"/>
+  <rect x="162" y="144" width="22" height="28" rx="4" fill="#8a8a8a"/>
+  <!-- stroke drawn by the pen -->
+  <path d="M78 160 C 96 120, 112 168, 140 112" fill="none" stroke="#f2f2f2" stroke-width="9" stroke-linecap="round"/>
+</svg>

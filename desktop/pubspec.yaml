@@ -1,0 +1,27 @@
+name: justaboard_desktop
+description: "Justaboard desktop app: setup wizard, settings and the USB engine (host/)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Shared panel model and tile look.
+  justaboard:
+    path: ..
+  # Linux tray (StatusNotifierItem); pure Dart.
+  dbus: ^0.7.14
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon_words_zh.txt
+    - assets/icon.png
