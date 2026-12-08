@@ -220,6 +220,10 @@ type usbHandle struct {
 	redirect uintptr // UsbDk handle
 	system   syscall.Handle
 	desc     []byte
+	// One read stays outstanding per IN endpoint across calls: a read that times out is waited
+	// on again rather than aborted, since aborting can leave the pipe unusable and loses data
+	// that arrives meanwhile.
+	reads map[uint8]*transfer
 }
 
 func openDevice(d usbDevice) (*usbHandle, error) {
@@ -233,11 +237,17 @@ func openDevice(d usbDevice) (*usbHandle, error) {
 		return nil, fmt.Errorf("UsbDk_StartRedirect: %w", err)
 	}
 	sys, _, _ := procGetRedirectorSysHandle.Call(r)
-	return &usbHandle{redirect: r, system: syscall.Handle(sys), desc: desc}, nil
+	return &usbHandle{redirect: r, system: syscall.Handle(sys), desc: desc, reads: map[uint8]*transfer{}}, nil
 }
 
-// Close returns the device to Windows.
+// Close cancels outstanding reads and returns the device to Windows.
 func (h *usbHandle) Close() error {
+	for ep, t := range h.reads {
+		procAbortPipe.Call(h.redirect, uintptr(ep))
+		t.wait(syscall.INFINITE)
+		t.close()
+	}
+	h.reads = nil
 	procStopRedirect.Call(h.redirect)
 	return nil
 }
@@ -247,7 +257,7 @@ func isTimeout(err error) bool { return errors.Is(err, errTimeout) }
 // isGone reports whether a transfer failed because the device was unplugged.
 func isGone(err error) bool {
 	for _, e := range []error{errDeviceGone, syscall.Errno(22), syscall.Errno(31), syscall.Errno(433),
-		syscall.Errno(1167), syscall.ERROR_FILE_NOT_FOUND, syscall.ERROR_OPERATION_ABORTED} {
+		syscall.Errno(1167), syscall.ERROR_FILE_NOT_FOUND} {
 		if errors.Is(err, e) {
 			return true
 		}
@@ -255,58 +265,97 @@ func isGone(err error) bool {
 	return false
 }
 
-func dataPtr(b []byte) unsafe.Pointer {
-	if len(b) == 0 {
-		return nil
-	}
-	return unsafe.Pointer(&b[0])
+// transfer is one UsbDk request. It is heap-allocated and stays referenced until it completes,
+// since the driver writes its result and data asynchronously.
+type transfer struct {
+	req   usbdkTransferRequest
+	ov    syscall.Overlapped
+	buf   []byte
+	done  bool // completed synchronously
+	h     *usbHandle
+	endpt uint8
 }
 
-// transfer runs one request and waits for it, aborting it after timeoutMs.
-func (h *usbHandle) transfer(proc *syscall.LazyProc, endpoint uint8, typ uint64, buf []byte, timeoutMs uint32) (int, error) {
+func (h *usbHandle) start(proc *syscall.LazyProc, endpoint uint8, typ uint64, buf []byte) (*transfer, error) {
 	e, _, err := procCreateEvent.Call(0, 1, 0, 0) // manual reset, not signaled
 	if e == 0 {
-		return 0, err
+		return nil, err
 	}
-	event := syscall.Handle(e)
-	defer syscall.CloseHandle(event)
-	ov := syscall.Overlapped{HEvent: event}
-	req := usbdkTransferRequest{endpoint: uint64(endpoint), buffer: dataPtr(buf), length: uint64(len(buf)), transferType: typ}
-	r, _, callErr := proc.Call(h.redirect, uintptr(unsafe.Pointer(&req)), uintptr(unsafe.Pointer(&ov)))
+	t := &transfer{buf: buf, h: h, endpt: endpoint}
+	t.ov.HEvent = syscall.Handle(e)
+	t.req = usbdkTransferRequest{endpoint: uint64(endpoint), length: uint64(len(buf)), transferType: typ}
+	if len(buf) > 0 {
+		t.req.buffer = unsafe.Pointer(&t.buf[0])
+	}
+	r, _, callErr := proc.Call(h.redirect, uintptr(unsafe.Pointer(&t.req)), uintptr(unsafe.Pointer(&t.ov)))
 	switch r {
 	case transferFailure:
-		return 0, callErr
+		t.close()
+		return nil, fmt.Errorf("endpoint %#x: %w", endpoint, callErr)
 	case transferSuccessAsync:
-		ev, _ := syscall.WaitForSingleObject(event, timeoutMs)
-		if ev == syscall.WAIT_TIMEOUT {
-			procAbortPipe.Call(h.redirect, uintptr(endpoint))
-			syscall.WaitForSingleObject(event, syscall.INFINITE)
-			return 0, errTimeout
-		}
-		var n uint32
-		if r, _, err := procGetOverlappedResult.Call(uintptr(h.system), uintptr(unsafe.Pointer(&ov)),
-			uintptr(unsafe.Pointer(&n)), 0); r == 0 {
-			return 0, err
-		}
+	default:
+		t.done = true
 	}
-	if req.usbdStatus == usbdStatusDeviceGone {
+	return t, nil
+}
+
+// wait reports whether the transfer completed within timeoutMs.
+func (t *transfer) wait(timeoutMs uint32) bool {
+	if t.done {
+		return true
+	}
+	ev, _ := syscall.WaitForSingleObject(t.ov.HEvent, timeoutMs)
+	t.done = ev != syscall.WAIT_TIMEOUT
+	return t.done
+}
+
+// result returns the bytes transferred once the transfer completed.
+func (t *transfer) result() (int, error) {
+	var n uint32
+	if r, _, err := procGetOverlappedResult.Call(uintptr(t.h.system), uintptr(unsafe.Pointer(&t.ov)),
+		uintptr(unsafe.Pointer(&n)), 0); r == 0 {
+		return 0, fmt.Errorf("endpoint %#x: %w", t.endpt, err)
+	}
+	switch t.req.usbdStatus {
+	case 0:
+		return int(t.req.bytesDone), nil
+	case usbdStatusDeviceGone:
 		return 0, errDeviceGone
 	}
-	if req.usbdStatus != 0 {
-		return 0, fmt.Errorf("USBD status %#x", req.usbdStatus)
+	return 0, fmt.Errorf("endpoint %#x: USBD status %#x", t.endpt, t.req.usbdStatus)
+}
+
+func (t *transfer) close() { syscall.CloseHandle(t.ov.HEvent) }
+
+// run starts a transfer and waits for it, aborting it after timeoutMs.
+func (h *usbHandle) run(proc *syscall.LazyProc, endpoint uint8, typ uint64, buf []byte, timeoutMs uint32) (int, error) {
+	t, err := h.start(proc, endpoint, typ, buf)
+	if err != nil {
+		return 0, err
 	}
-	return int(req.bytesDone), nil
+	defer t.close()
+	if !t.wait(timeoutMs) {
+		procAbortPipe.Call(h.redirect, uintptr(endpoint))
+		t.wait(syscall.INFINITE)
+		return 0, errTimeout
+	}
+	return t.result()
 }
 
 func (h *usbHandle) control(requestType, request uint8, value, index uint16, data []byte, timeoutMs uint32) (int, error) {
-	// Control transfers carry the setup packet in front of the data.
+	// Control transfers carry the setup packet in front of the data, and go through ReadPipe
+	// or WritePipe by direction, as in libusb's UsbDk backend.
 	buf := make([]byte, 8+len(data))
 	buf[0], buf[1] = requestType, request
 	binary.LittleEndian.PutUint16(buf[2:], value)
 	binary.LittleEndian.PutUint16(buf[4:], index)
 	binary.LittleEndian.PutUint16(buf[6:], uint16(len(data)))
 	copy(buf[8:], data)
-	n, err := h.transfer(procWritePipe, 0, controlTransfer, buf, timeoutMs)
+	proc := procWritePipe
+	if requestType&0x80 != 0 {
+		proc = procReadPipe
+	}
+	n, err := h.run(proc, 0, controlTransfer, buf, timeoutMs)
 	if err != nil {
 		return 0, err
 	}
@@ -317,11 +366,24 @@ func (h *usbHandle) control(requestType, request uint8, value, index uint16, dat
 }
 
 func (h *usbHandle) bulk(endpoint uint8, data []byte, timeoutMs uint32) (int, error) {
-	proc := procWritePipe
-	if endpoint&0x80 != 0 {
-		proc = procReadPipe
+	if endpoint&0x80 == 0 {
+		return h.run(procWritePipe, endpoint, bulkTransfer, data, timeoutMs)
 	}
-	return h.transfer(proc, endpoint, bulkTransfer, data, timeoutMs)
+	t := h.reads[endpoint]
+	if t == nil {
+		var err error
+		if t, err = h.start(procReadPipe, endpoint, bulkTransfer, make([]byte, len(data))); err != nil {
+			return 0, err
+		}
+		h.reads[endpoint] = t
+	}
+	if !t.wait(timeoutMs) {
+		return 0, errTimeout
+	}
+	delete(h.reads, endpoint)
+	defer t.close()
+	n, err := t.result()
+	return copy(data, t.buf[:n]), err
 }
 
 // A redirected device belongs to this process entirely.
